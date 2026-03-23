@@ -1,0 +1,575 @@
+{
+  "app_id": "746850",
+  "name": "Cloudpunk",
+  "last_updated": "2026-03-23T01:10:14Z",
+  "history": [
+    {
+      "month": "2026-02",
+      "month_label": "February 2026",
+      "avg_players": 14.13,
+      "gain": -7.3,
+      "gain_pct": -34.06,
+      "peak_players": 34
+    },
+    {
+      "month": "2026-01",
+      "month_label": "January 2026",
+      "avg_players": 21.43,
+      "gain": 2.23,
+      "gain_pct": 11.59,
+      "peak_players": 58
+    },
+    {
+      "month": "2025-12",
+      "month_label": "December 2025",
+      "avg_players": 19.2,
+      "gain": 1.76,
+      "gain_pct": 10.08,
+      "peak_players": 43
+    },
+    {
+      "month": "2025-11",
+      "month_label": "November 2025",
+      "avg_players": 17.44,
+      "gain": -1.21,
+      "gain_pct": -6.48,
+      "peak_players": 51
+    },
+    {
+      "month": "2025-10",
+      "month_label": "October 2025",
+      "avg_players": 18.65,
+      "gain": 1.18,
+      "gain_pct": 6.77,
+      "peak_players": 44
+    },
+    {
+      "month": "2025-09",
+      "month_label": "September 2025",
+      "avg_players": 17.47,
+      "gain": -2.03,
+      "gain_pct": -10.42,
+      "peak_players": 48
+    },
+    {
+      "month": "2025-08",
+      "month_label": "August 2025",
+      "avg_players": 19.5,
+      "gain": -6.4,
+      "gain_pct": -24.71,
+      "peak_players": 44
+    },
+    {
+      "month": "2025-07",
+      "month_label": "July 2025",
+      "avg_players": 25.9,
+      "gain": 9.3,
+      "gain_pct": 56.06,
+      "peak_players": 82
+    },
+    {
+      "month": "2025-06",
+      "month_label": "June 2025",
+      "avg_players": 16.6,
+      "gain": -3.2,
+      "gain_pct": -16.15,
+      "peak_players": 43
+    },
+    {
+      "month": "2025-05",
+      "month_label": "May 2025",
+      "avg_players": 19.79,
+      "gain": -0.6,
+      "gain_pct": -2.95,
+      "peak_players": 47
+    },
+    {
+      "month": "2025-04",
+      "month_label": "April 2025",
+      "avg_players": 20.39,
+      "gain": -2.11,
+      "gain_pct": -9.38,
+      "peak_players": 57
+    },
+    {
+      "month": "2025-03",
+      "month_label": "March 2025",
+      "avg_players": 22.5,
+      "gain": 2.94,
+      "gain_pct": 15.01,
+      "peak_players": 58
+    },
+    {
+      "month": "2025-02",
+      "month_label": "February 2025",
+      "avg_players": 19.57,
+      "gain": -8.31,
+      "gain_pct": -29.82,
+      "peak_players": 47
+    },
+    {
+      "month": "2025-01",
+      "month_label": "January 2025",
+      "avg_players": 27.88,
+      "gain": 1.84,
+      "gain_pct": 7.07,
+      "peak_players": 67
+    },
+    {
+      "month": "2024-12",
+      "month_label": "December 2024",
+      "avg_players": 26.04,
+      "gain": -16.33,
+      "gain_pct": -38.54,
+      "peak_players": 63
+    },
+    {
+      "month": "2024-11",
+      "month_label": "November 2024",
+      "avg_players": 42.37,
+      "gain": 25.43,
+      "gain_pct": 150.11,
+      "peak_players": 218
+    },
+    {
+      "month": "2024-10",
+      "month_label": "October 2024",
+      "avg_players": 16.94,
+      "gain": -7.61,
+      "gain_pct": -30.99,
+      "peak_players": 40
+    },
+    {
+      "month": "2024-09",
+      "month_label": "September 2024",
+      "avg_players": 24.55,
+      "gain": 1.78,
+      "gain_pct": 7.8,
+      "peak_players": 75
+    },
+    {
+      "month": "2024-08",
+      "month_label": "August 2024",
+      "avg_players": 22.77,
+      "gain": -4.13,
+      "gain_pct": -15.37,
+      "peak_players": 61
+    },
+    {
+      "month": "2024-07",
+      "month_label": "July 2024",
+      "avg_players": 26.9,
+      "gain": 1.3,
+      "gain_pct": 5.06,
+      "peak_players": 67
+    },
+    {
+      "month": "2024-06",
+      "month_label": "June 2024",
+      "avg_players": 25.61,
+      "gain": 8.62,
+      "gain_pct": 50.76,
+      "peak_players": 89
+    },
+    {
+      "month": "2024-05",
+      "month_label": "May 2024",
+      "avg_players": 16.99,
+      "gain": -6.58,
+      "gain_pct": -27.93,
+      "peak_players": 42
+    },
+    {
+      "month": "2024-04",
+      "month_label": "April 2024",
+      "avg_players": 23.57,
+      "gain": -7.38,
+      "gain_pct": -23.85,
+      "peak_players": 71
+    },
+    {
+      "month": "2024-03",
+      "month_label": "March 2024",
+      "avg_players": 30.95,
+      "gain": 12.04,
+      "gain_pct": 63.66,
+      "peak_players": 75
+    },
+    {
+      "month": "2024-02",
+      "month_label": "February 2024",
+      "avg_players": 18.91,
+      "gain": -7.99,
+      "gain_pct": -29.69,
+      "peak_players": 45
+    },
+    {
+      "month": "2024-01",
+      "month_label": "January 2024",
+      "avg_players": 26.9,
+      "gain": -4.32,
+      "gain_pct": -13.85,
+      "peak_players": 59
+    },
+    {
+      "month": "2023-12",
+      "month_label": "December 2023",
+      "avg_players": 31.22,
+      "gain": 7.02,
+      "gain_pct": 28.99,
+      "peak_players": 69
+    },
+    {
+      "month": "2023-11",
+      "month_label": "November 2023",
+      "avg_players": 24.2,
+      "gain": -2.0,
+      "gain_pct": -7.63,
+      "peak_players": 60
+    },
+    {
+      "month": "2023-10",
+      "month_label": "October 2023",
+      "avg_players": 26.2,
+      "gain": 1.69,
+      "gain_pct": 6.88,
+      "peak_players": 73
+    },
+    {
+      "month": "2023-09",
+      "month_label": "September 2023",
+      "avg_players": 24.52,
+      "gain": -9.13,
+      "gain_pct": -27.13,
+      "peak_players": 70
+    },
+    {
+      "month": "2023-08",
+      "month_label": "August 2023",
+      "avg_players": 33.64,
+      "gain": -17.33,
+      "gain_pct": -34.0,
+      "peak_players": 97
+    },
+    {
+      "month": "2023-07",
+      "month_label": "July 2023",
+      "avg_players": 50.97,
+      "gain": 8.0,
+      "gain_pct": 18.61,
+      "peak_players": 115
+    },
+    {
+      "month": "2023-06",
+      "month_label": "June 2023",
+      "avg_players": 42.98,
+      "gain": 10.06,
+      "gain_pct": 30.57,
+      "peak_players": 121
+    },
+    {
+      "month": "2023-05",
+      "month_label": "May 2023",
+      "avg_players": 32.92,
+      "gain": -6.69,
+      "gain_pct": -16.89,
+      "peak_players": 98
+    },
+    {
+      "month": "2023-04",
+      "month_label": "April 2023",
+      "avg_players": 39.6,
+      "gain": 7.54,
+      "gain_pct": 23.53,
+      "peak_players": 194
+    },
+    {
+      "month": "2023-03",
+      "month_label": "March 2023",
+      "avg_players": 32.06,
+      "gain": 8.32,
+      "gain_pct": 35.04,
+      "peak_players": 77
+    },
+    {
+      "month": "2023-02",
+      "month_label": "February 2023",
+      "avg_players": 23.74,
+      "gain": -20.54,
+      "gain_pct": -46.38,
+      "peak_players": 65
+    },
+    {
+      "month": "2023-01",
+      "month_label": "January 2023",
+      "avg_players": 44.28,
+      "gain": 1.86,
+      "gain_pct": 4.38,
+      "peak_players": 97
+    },
+    {
+      "month": "2022-12",
+      "month_label": "December 2022",
+      "avg_players": 42.42,
+      "gain": 7.79,
+      "gain_pct": 22.51,
+      "peak_players": 83
+    },
+    {
+      "month": "2022-11",
+      "month_label": "November 2022",
+      "avg_players": 34.63,
+      "gain": -34.81,
+      "gain_pct": -50.13,
+      "peak_players": 76
+    },
+    {
+      "month": "2022-10",
+      "month_label": "October 2022",
+      "avg_players": 69.43,
+      "gain": 28.45,
+      "gain_pct": 69.41,
+      "peak_players": 470
+    },
+    {
+      "month": "2022-09",
+      "month_label": "September 2022",
+      "avg_players": 40.98,
+      "gain": -3.22,
+      "gain_pct": -7.29,
+      "peak_players": 119
+    },
+    {
+      "month": "2022-08",
+      "month_label": "August 2022",
+      "avg_players": 44.21,
+      "gain": -4.56,
+      "gain_pct": -9.36,
+      "peak_players": 144
+    },
+    {
+      "month": "2022-07",
+      "month_label": "July 2022",
+      "avg_players": 48.77,
+      "gain": -14.23,
+      "gain_pct": -22.58,
+      "peak_players": 115
+    },
+    {
+      "month": "2022-06",
+      "month_label": "June 2022",
+      "avg_players": 63.0,
+      "gain": 29.06,
+      "gain_pct": 85.64,
+      "peak_players": 179
+    },
+    {
+      "month": "2022-05",
+      "month_label": "May 2022",
+      "avg_players": 33.94,
+      "gain": -4.71,
+      "gain_pct": -12.18,
+      "peak_players": 112
+    },
+    {
+      "month": "2022-04",
+      "month_label": "April 2022",
+      "avg_players": 38.64,
+      "gain": -11.33,
+      "gain_pct": -22.67,
+      "peak_players": 103
+    },
+    {
+      "month": "2022-03",
+      "month_label": "March 2022",
+      "avg_players": 49.98,
+      "gain": -16.95,
+      "gain_pct": -25.33,
+      "peak_players": 116
+    },
+    {
+      "month": "2022-02",
+      "month_label": "February 2022",
+      "avg_players": 66.93,
+      "gain": -28.34,
+      "gain_pct": -29.75,
+      "peak_players": 137
+    },
+    {
+      "month": "2022-01",
+      "month_label": "January 2022",
+      "avg_players": 95.27,
+      "gain": 55.79,
+      "gain_pct": 141.33,
+      "peak_players": 590
+    },
+    {
+      "month": "2021-12",
+      "month_label": "December 2021",
+      "avg_players": 39.48,
+      "gain": -11.15,
+      "gain_pct": -22.03,
+      "peak_players": 94
+    },
+    {
+      "month": "2021-11",
+      "month_label": "November 2021",
+      "avg_players": 50.63,
+      "gain": 11.89,
+      "gain_pct": 30.7,
+      "peak_players": 128
+    },
+    {
+      "month": "2021-10",
+      "month_label": "October 2021",
+      "avg_players": 38.74,
+      "gain": -13.39,
+      "gain_pct": -25.68,
+      "peak_players": 115
+    },
+    {
+      "month": "2021-09",
+      "month_label": "September 2021",
+      "avg_players": 52.12,
+      "gain": 2.17,
+      "gain_pct": 4.35,
+      "peak_players": 161
+    },
+    {
+      "month": "2021-08",
+      "month_label": "August 2021",
+      "avg_players": 49.95,
+      "gain": -46.13,
+      "gain_pct": -48.01,
+      "peak_players": 141
+    },
+    {
+      "month": "2021-07",
+      "month_label": "July 2021",
+      "avg_players": 96.08,
+      "gain": -19.19,
+      "gain_pct": -16.65,
+      "peak_players": 220
+    },
+    {
+      "month": "2021-06",
+      "month_label": "June 2021",
+      "avg_players": 115.27,
+      "gain": 18.75,
+      "gain_pct": 19.42,
+      "peak_players": 367
+    },
+    {
+      "month": "2021-05",
+      "month_label": "May 2021",
+      "avg_players": 96.52,
+      "gain": 57.35,
+      "gain_pct": 146.42,
+      "peak_players": 579
+    },
+    {
+      "month": "2021-04",
+      "month_label": "April 2021",
+      "avg_players": 39.17,
+      "gain": 20.31,
+      "gain_pct": 107.71,
+      "peak_players": 118
+    },
+    {
+      "month": "2021-03",
+      "month_label": "March 2021",
+      "avg_players": 18.86,
+      "gain": -15.4,
+      "gain_pct": -44.94,
+      "peak_players": 75
+    },
+    {
+      "month": "2021-02",
+      "month_label": "February 2021",
+      "avg_players": 34.25,
+      "gain": -13.69,
+      "gain_pct": -28.55,
+      "peak_players": 83
+    },
+    {
+      "month": "2021-01",
+      "month_label": "January 2021",
+      "avg_players": 47.94,
+      "gain": -15.19,
+      "gain_pct": -24.06,
+      "peak_players": 145
+    },
+    {
+      "month": "2020-12",
+      "month_label": "December 2020",
+      "avg_players": 63.13,
+      "gain": -28.19,
+      "gain_pct": -30.87,
+      "peak_players": 185
+    },
+    {
+      "month": "2020-11",
+      "month_label": "November 2020",
+      "avg_players": 91.32,
+      "gain": 29.1,
+      "gain_pct": 46.78,
+      "peak_players": 275
+    },
+    {
+      "month": "2020-10",
+      "month_label": "October 2020",
+      "avg_players": 62.22,
+      "gain": 11.69,
+      "gain_pct": 23.13,
+      "peak_players": 410
+    },
+    {
+      "month": "2020-09",
+      "month_label": "September 2020",
+      "avg_players": 50.53,
+      "gain": 5.49,
+      "gain_pct": 12.19,
+      "peak_players": 131
+    },
+    {
+      "month": "2020-08",
+      "month_label": "August 2020",
+      "avg_players": 45.04,
+      "gain": -80.21,
+      "gain_pct": -64.04,
+      "peak_players": 137
+    },
+    {
+      "month": "2020-07",
+      "month_label": "July 2020",
+      "avg_players": 125.25,
+      "gain": -1.35,
+      "gain_pct": -1.06,
+      "peak_players": 425
+    },
+    {
+      "month": "2020-06",
+      "month_label": "June 2020",
+      "avg_players": 126.6,
+      "gain": -9.08,
+      "gain_pct": -6.69,
+      "peak_players": 539
+    },
+    {
+      "month": "2020-05",
+      "month_label": "May 2020",
+      "avg_players": 135.68,
+      "gain": -390.13,
+      "gain_pct": -74.2,
+      "peak_players": 535
+    },
+    {
+      "month": "2020-04",
+      "month_label": "April 2020",
+      "avg_players": 525.81,
+      "gain": null,
+      "gain_pct": null,
+      "peak_players": 914
+    }
+  ]
+}
